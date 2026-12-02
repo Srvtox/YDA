@@ -1,6 +1,6 @@
 # V2Ray Active Configs
 
-Last update: 2026-12-01 08:04:53 UTC
+Last update: 2026-12-02 06:18:31 UTC
 
 Source: [Vless.txt](https://raw.githubusercontent.com/Argh94/V2RayAutoConfig/refs/heads/main/configs/Vless.txt)
 
